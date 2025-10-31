@@ -1,0 +1,8 @@
+/target
+/data
+
+
+# Terraform files
+.terraform/
+*.tfstate
+*.tfstate.*
